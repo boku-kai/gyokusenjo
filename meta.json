@@ -1,0 +1,186 @@
+{
+ "id": "w079",
+ "repo": "gyokusenjo",
+ "repository": "https://github.com/boku-kai/gyokusenjo",
+ "title": "玉泉帖",
+ "writer": "小野道風",
+ "script": "行書・草書",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1113458",
+   "title": "玉泉帖 : 伝小野道風筆",
+   "year": 1937,
+   "source": "https://dl.ndl.go.jp/pid/1113458",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1113458/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1113458/images/003.jpg",
+     "thumb": "ndl/1113458/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000003",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      550,
+      307,
+      1271,
+      2235
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/004.jpg",
+     "thumb": "ndl/1113458/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000004",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      495,
+      230,
+      1360,
+      2280
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/005.jpg",
+     "thumb": "ndl/1113458/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000005",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      378,
+      309,
+      1567,
+      2284
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/006.jpg",
+     "thumb": "ndl/1113458/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000006",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      385,
+      240,
+      1560,
+      2360
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/007.jpg",
+     "thumb": "ndl/1113458/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000007",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      325,
+      304,
+      1664,
+      2304
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/008.jpg",
+     "thumb": "ndl/1113458/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000008",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      423,
+      330,
+      1518,
+      2277
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/009.jpg",
+     "thumb": "ndl/1113458/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000009",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      272,
+      253,
+      1789,
+      2360
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/010.jpg",
+     "thumb": "ndl/1113458/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000010",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      448,
+      311,
+      1474,
+      2319
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/011.jpg",
+     "thumb": "ndl/1113458/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000011",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      279,
+      272,
+      1747,
+      2330
+     ]
+    },
+    {
+     "file": "ndl/1113458/images/012.jpg",
+     "thumb": "ndl/1113458/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1113458/R0000012",
+     "width": 2321,
+     "height": 2776,
+     "rect": [
+      550,
+      300,
+      1300,
+      2300
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 140,
+  "books": [
+   {
+    "book": "玉泉帖 (1937 年の複製)",
+    "year": "1937",
+    "source": "https://dl.ndl.go.jp/pid/1113458",
+    "holder": "国立国会図書館",
+    "count": 140,
+    "scripts": {
+     "行書": 52,
+     "草書": 88
+    }
+   }
+  ]
+ }
+}
